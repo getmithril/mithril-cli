@@ -1,0 +1,36 @@
+{
+  "name": "@mithril/cli",
+  "version": "0.1.0",
+  "description": "Mithril CLI — lets fiduciaries do bookkeeping across their clients from Claude Code.",
+  "type": "module",
+  "bin": {
+    "mithril": "./mithril.mjs"
+  },
+  "files": [
+    "mithril.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/getmithril/mithril-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getmithril/mithril-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/getmithril/mithril-cli/issues"
+  },
+  "keywords": [
+    "mithril",
+    "fiduciary",
+    "treuhand",
+    "bookkeeping",
+    "cli",
+    "claude-code"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
